@@ -33,8 +33,8 @@ let
         src = fetchFromGitHub {
           owner = "AsahiLinux";
           repo = "linux";
-          tag = "asahi-7.3.7-1";
-          hash = "sha256-5hAoaT9aDf1RwFcxMOPBIWgWEU+lgj7COoa7oQ2WIZI=";
+          rev = "c65ee4510bec70e3f0662de7f3675b36e4d0f9dd";
+          hash = "sha256-VF+rFePHts2Jejhh+Hnmp+b82ylX8jfjZMVYTneUT48=";
         };
 
         kernelPatches = [

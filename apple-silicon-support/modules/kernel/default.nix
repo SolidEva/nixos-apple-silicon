@@ -20,6 +20,10 @@
     # source: https://www.kernel.org/doc/html/latest/scheduler/sched-energy.html
     powerManagement.cpuFreqGovernor = lib.mkOverride 800 "schedutil";
 
+    boot.extraModulePackages = [
+      config.boot.kernelPackages.evdi # DisplayLink USB display adapter support
+    ];
+
     boot.initrd.availableKernelModules = [
       # list of initrd modules stolen from
       # https://github.com/AsahiLinux/asahi-scripts/blob/f461f080a1d2575ae4b82879b5624360db3cff8c/initcpio/install/asahi
