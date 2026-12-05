@@ -72,6 +72,10 @@ let
             };
             features.rust = true;
           }
+          {
+            name = "apple-power-management";
+            patch = ./apple-use-pmp.patch;
+          }
         ]
         ++ _kernelPatches;
       } extraArgs
