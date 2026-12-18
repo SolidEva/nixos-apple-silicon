@@ -35,6 +35,7 @@ let
           repo = "linux";
           rev = "c65ee4510bec70e3f0662de7f3675b36e4d0f9dd";
           hash = "sha256-VF+rFePHts2Jejhh+Hnmp+b82ylX8jfjZMVYTneUT48=";
+          forceFetchGit = true;
         };
 
         kernelPatches = [
